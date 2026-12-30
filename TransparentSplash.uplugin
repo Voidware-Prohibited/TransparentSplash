@@ -19,7 +19,7 @@
 		{
 			"Name": "TransparentSplash",
 			"Type": "Runtime",
-			"LoadingPhase": "EarliestPossible"
+			"LoadingPhase": "PreEarlyLoadingScreen"
 		}
 	]
 }

@@ -36,8 +36,10 @@ public class TransparentSplash : ModuleRules
 		}
 		else if (Target.Platform == UnrealTargetPlatform.Linux)
 		{
+			PublicSystemLibraries.AddRange(new string[] { "X11", "Xext" });
 			AddEngineThirdPartyPrivateStaticDependencies(Target, "SDL2");
 		}
+		
 			
 		
 		PrivateDependencyModuleNames.AddRange(
